@@ -2,7 +2,7 @@
 
 Plugins for [Tern](https://docs.stencil.so/tern/), the terminal by Stencil. Each one is a
 folder with a `plugin.toml` and Luau sources, installed straight from this repository;
-Todo + Jira, a fork of someone else's plugin, keeps its code in its own repository.
+Todo + Jira and Tab Design keep their code in separate repositories.
 
 <table>
   <tr>
@@ -72,6 +72,16 @@ Todo + Jira, a fork of someone else's plugin, keeps its code in its own reposito
       <a href="tern-databases"><img src="tern-databases/docs/console.png" alt="Tables of a PostgreSQL connection, a query with a ? request line and column completion, and its results"></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="tern-tab-design">Tab Design</a></h3>
+      <p>Give each tab its own icon and background. Use the macOS editor or ask Carly
+      to draw a scene. The same design appears in the sidebar and horizontal tab bar.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="tern-tab-design"><img src="tern-tab-design/docs/vertical.png" alt="Roadmap with a mountain sunset, Deploy with hazard stripes, Metrics with a grid, and Notes with dots"></a>
+    </td>
+  </tr>
 </table>
 
 ## Install
@@ -84,11 +94,12 @@ tern plugin install github.com/sneaky-bulgarian/tern-plugins/tern-git-identity
 tern plugin install github.com/sneaky-bulgarian/tern-plugins/tern-allure
 tern plugin install github.com/sneaky-bulgarian/tern-plugins/tern-databases
 tern plugin install github.com/sneaky-bulgarian/tern-todo
+tern plugin install github.com/cmd8/tern-tab-design
 ```
 
 `tern plugin list` shows what loaded; `tern plugin remove <id>` takes one out again.
 Built and tested with Tern 0.9.12; omp Sessions, Git Identity and Allure Report with 0.9.13;
-Databases with 0.9.14.
+Databases with 0.9.14. Tab Design was tested with Tern 1.0.3 on macOS.
 
 | Plugin | Opens with | What it does |
 | --- | --- | --- |
@@ -99,6 +110,7 @@ Databases with 0.9.14.
 | [Git Identity](tern-git-identity) | <kbd>⇧</kbd><kbd>⌘</kbd><kbd>Y</kbd>, **git user** in the status line, or the Files pane's person button | Choose or add the git user a repository commits as |
 | [Allure Report](tern-allure) | <kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd>, **Allure** in the status line, or the Files pane's chart button | Allure results as launches, with suites, behaviors, categories, steps, attachments, retries and history |
 | [Databases](tern-databases) | <kbd>⌥</kbd><kbd>⇧</kbd><kbd>⌘</kbd><kbd>D</kbd>, **Databases** in the status line, or **Open with Databases** on a SQLite file | Connections to PostgreSQL, SQLite, Trino and Redis with keychain passwords; tables and keys, completion, results; a `?` line asks the session's agent for the query |
+| [Tab Design](tern-tab-design) | **Tab appearance: edit** in the palette | Custom icons and backgrounds for individual tabs on macOS |
 
 ## Develop
 
